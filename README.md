@@ -16,9 +16,10 @@
 ## 🧠 About Fairytale Quiz
 
 **Fairytale Quiz** is an interactive React-based quiz game where users can:
-- 🎯 Answer themed questions about fairytales and folklore  
-- 📊 View their score instantly after completing the quiz  
-- 🎨 Enjoy a beautiful, whimsical UI designed to feel magical and playful  
+
+- 🎯 Answer themed questions about fairytales and folklore
+- 📊 View their score instantly after completing the quiz
+- 🎨 Enjoy a beautiful, whimsical UI designed to feel magical and playful
 
 The app is lightweight, fast, and optimized for all devices.
 
@@ -26,11 +27,11 @@ The app is lightweight, fast, and optimized for all devices.
 
 ## ✨ Features
 
-- **React + Vite** for blazing fast performance  
-- **Interactive quiz** with instant scoring  
-- **Responsive UI** that works on desktop, tablet, and mobile  
-- **Deployed on GitHub Pages** for easy access  
-- **Whimsical theme** with SVG illustrations and smooth design  
+- **React + Vite** for blazing fast performance
+- **Interactive quiz** with instant scoring
+- **Responsive UI** that works on desktop, tablet, and mobile
+- **Deployed on GitHub Pages** for easy access
+- **Whimsical theme** with SVG illustrations and smooth design
 
 ---
 
@@ -43,12 +44,12 @@ The app is lightweight, fast, and optimized for all devices.
 
 ## 🛠 Tech Stack
 
-| Tech             | Description                            |
-|------------------|----------------------------------------|
-| React            | Component-based frontend framework     |
-| Vite             | Modern build tool for React            |
-| GitHub Pages     | Hosting & deployment                   |
-| CSS              | Custom styling for UI/UX               |
+| Tech         | Description                        |
+| ------------ | ---------------------------------- |
+| React        | Component-based frontend framework |
+| Vite         | Modern build tool for React        |
+| GitHub Pages | Hosting & deployment               |
+| CSS          | Custom styling for UI/UX           |
 
 ---
 
@@ -57,14 +58,23 @@ The app is lightweight, fast, and optimized for all devices.
 > Add your screenshots inside a `/screenshots` folder and replace the links below once available.
 
 ### 🏰 Home Page
+
 <p align="center">
-  <img src="./screenshots/home.png" alt="Fairytale Quiz Home Page" width="80%">
+  <img src="./images/home-page.png" alt="Fairytale Quiz Home Page" width="80%">
 </p>
 
 ### ✨ Quiz Page
+
 <p align="center">
-  <img src="./screenshots/quiz.png" alt="Fairytale Quiz Game Page" width="80%">
+  <img src="./images/quiz-page.png" alt="Fairytale Quiz Game Page" width="80%">
 </p>
+
+---
+
+## 🙋‍♀️ About Me
+
+Khushi Sharma
+Frontend Developer 💻 | UI/UX Enthusiast 🎨 | Creative Thinker ✨
 
 ---
 
@@ -84,7 +94,4 @@ npm run dev
 This project is licensed under the MIT License.
 Feel free to use and customize it as you like!
 
-🙋‍♀️ About Me
-
-Khushi Sharma
-Frontend Developer 💻 | UI/UX Enthusiast 🎨 | Creative Thinker ✨
+```
