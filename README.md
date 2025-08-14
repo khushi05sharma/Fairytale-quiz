@@ -1,7 +1,7 @@
 <h1 align="center">🧚‍♀️ Fairytale Quiz</h1>
 
 <p align="center">
-  A magical quiz app built with <strong>React</strong> and <strong>Vite</strong>!  
+  A magical quiz webiste built with <strong>React</strong> and <strong>Vite</strong>!  
   Test your fairytale knowledge with a fun, interactive, and responsive design.  
 </p>
 
@@ -55,8 +55,6 @@ The app is lightweight, fast, and optimized for all devices.
 
 ## 📸 Screenshots
 
-> Add your screenshots inside a `/screenshots` folder and replace the links below once available.
-
 ### 🏰 Home Page
 
 <p align="center">
@@ -92,6 +90,5 @@ npm run dev
 📄 License
 
 This project is licensed under the MIT License.
-Feel free to use and customize it as you like!
 
 ```
