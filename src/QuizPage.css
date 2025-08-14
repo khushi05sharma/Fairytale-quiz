@@ -1,0 +1,73 @@
+.quiz-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+  width: 100%;
+  background: url("./assets/unicorn.svg") 1% 5%,
+    url("./assets/castle.svg") 20% 100%, url("./assets/cinderella.svg") 100% 80%,
+    url("./assets/magic-wand.svg") 1% 80%, url("./assets/jasmine.svg") 70% 15%,
+    url("./assets/shoe.svg") 100% 16%, url("./assets/unicorn.svg") 55% 90%,
+    url("./assets/cinderella.svg") 25% 18%, url("./assets/shoe.svg") 80% 100%,
+    url("./assets/magic-wand.svg") 90% 1%, url("./assets/castle.svg") 45% 2%,
+    url("./assets/jasmine.svg") 30% 80%;
+
+  background-repeat: no-repeat;
+  background-size: 50px 50px;
+  padding: 0;
+}
+
+.quiz-result h1 {
+  text-align: center;
+  color: rgb(234, 210, 148);
+  margin-top: 2px;
+  text-shadow: 0px 2px 2px rgba(176, 150, 169, 0.914);
+}
+
+.quiz-result p {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  padding-inline: 8vh;
+  padding-block: 6vh;
+  color: whitesmoke;
+  font-size: larger;
+}
+
+.quiz-result strong {
+  color: rgb(252, 144, 241);
+  font-size: larger;
+}
+
+@media (max-width: 768px) {
+  .quiz-result p {
+    padding-inline: 8vh;
+    padding-block: 6vh;
+    font-size: large;
+  }
+
+  .quiz-result h1 {
+    font-size: 1.8rem;
+  }
+
+  .quiz-result strong {
+    font-size: large;
+  }
+}
+
+@media (max-width: 480px) {
+  .quiz-result p {
+    padding-inline: 5vh;
+    padding-block: 4vh;
+    font-size: small;
+  }
+
+  .quiz-result h1 {
+    font-size: 1.2rem;
+  }
+
+  .quiz-result strong {
+    font-size: small;
+  }
+}
